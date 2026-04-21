@@ -1,0 +1,41 @@
+# Core Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Database
+sqlalchemy==2.0.36
+
+# Configuration & Settings
+pydantic==2.10.4
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[argon2]==1.7.4
+argon2-cffi==23.1.0
+
+# Google Gmail API
+google-auth==2.37.0
+google-auth-oauthlib==1.2.1
+google-api-python-client==2.156.0
+
+# HTTP Requests
+requests==2.32.3
+
+# Email Validation
+email-validator==2.2.0
+
+# ONNX Runtime Embeddings (Lightweight, No PyTorch)
+onnxruntime==1.20.1
+tokenizers==0.21.0
+huggingface-hub==0.27.0
+
+# Vector Search
+faiss-cpu==1.9.0
+
+# Background Tasks
+apscheduler==3.11.0
+
+# Utilities
+numpy==1.26.4
