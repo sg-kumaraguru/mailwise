@@ -3,3 +3,11 @@
 venv/
 data/
 __pycache__/
+
+logs
+*.log
+
+node_modules
+dist
+dist-ssr
+*.local
